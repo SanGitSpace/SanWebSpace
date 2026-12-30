@@ -1,0 +1,5 @@
+slug,name,title,description,color,size,x,y,ring
+learning,Earth,Learning Content,Guides and study notes on AI and cloud.,#3d8bff,128,-55,-20,no
+projects,Mars,Projects,Things I have built and am building.,#e2603f,96,50,-55,no
+notes,Saturn,Notes,Short write-ups from day-to-day work.,#d9b36c,112,62,40,yes
+about,Neptune,About,Who I am and how to reach me.,#6f7bf7,88,-40,60,no

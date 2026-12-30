@@ -1,0 +1,15 @@
+{
+  "name": "space-site",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build"
+  },
+  "dependencies": {
+    "marked": "^18.4.5",
+    "next": "^16.5.3",
+    "papaparse": "^5.4.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}

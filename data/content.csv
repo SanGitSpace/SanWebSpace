@@ -1,0 +1,6 @@
+planet,heading,body,link,linkLabel
+learning,Serverless basics,"How API Gateway, Lambda and DynamoDB fit together.",https://docs.aws.amazon.com/lambda/,Read the Lambda docs
+learning,Model Context Protocol,A standard way to connect AI apps to tools and data.,https://modelcontextprotocol.io,Visit the MCP site
+projects,Sample project,Replace this row with one of your projects.,,
+notes,First note,Replace this row with your first note.,,
+about,Hello,Add a short introduction here.,,
